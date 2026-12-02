@@ -5,7 +5,7 @@
   "type": "stock",
   "active": true,
   "createdAt": "2026-06-16T02:56:45.770Z",
-  "updatedAt": "2026-12-01T04:39:01.234Z",
+  "updatedAt": "2026-12-02T04:56:55.050Z",
   "inactiveAt": null,
   "source": {
     "primary": "twse",
@@ -17,14 +17,6 @@
     ]
   },
   "rows": [
-    {
-      "d": "2025-12-31",
-      "o": 39.2,
-      "h": 39.4,
-      "l": 38.8,
-      "c": 39,
-      "v": 10619995
-    },
     {
       "d": "2026-01-02",
       "o": 39.3,
@@ -1776,10 +1768,18 @@
       "l": 60.9,
       "c": 62.5,
       "v": 25204025
+    },
+    {
+      "d": "2026-12-01",
+      "o": 61.9,
+      "h": 64.5,
+      "l": 61.8,
+      "c": 63.3,
+      "v": 19711322
     }
   ],
   "meta": {
-    "latestDate": "2026-11-30",
+    "latestDate": "2026-12-01",
     "rowCount": 220,
     "retentionRows": 220,
     "ma60Ready": true,
@@ -1796,9 +1796,9 @@
   },
   "status": {
     "state": "pass",
-    "lastRequestedAt": "2026-12-01T04:39:01.234Z",
-    "lastRefreshAt": "2026-12-01T04:39:01.234Z",
-    "lastGoodAt": "2026-12-01T04:39:01.234Z",
+    "lastRequestedAt": "2026-12-02T04:56:55.050Z",
+    "lastRefreshAt": "2026-12-02T04:56:55.050Z",
+    "lastGoodAt": "2026-12-02T04:56:55.050Z",
     "lastError": null
   }
 }
