@@ -5,7 +5,7 @@
   "type": "etf",
   "active": true,
   "createdAt": "2026-06-16T01:47:31.987Z",
-  "updatedAt": "2026-12-04T18:57:36.279Z",
+  "updatedAt": "2026-12-07T20:59:46.773Z",
   "inactiveAt": null,
   "source": {
     "primary": "twse",
@@ -17,14 +17,6 @@
     ]
   },
   "rows": [
-    {
-      "d": "2026-01-07",
-      "o": 70.4,
-      "h": 70.45,
-      "l": 69.7,
-      "c": 69.85,
-      "v": 122267721
-    },
     {
       "d": "2026-01-08",
       "o": 69.65,
@@ -1776,10 +1768,18 @@
       "l": 96.4,
       "c": 96.4,
       "v": 100787564
+    },
+    {
+      "d": "2026-12-07",
+      "o": 94.1,
+      "h": 94.15,
+      "l": 91.65,
+      "c": 91.65,
+      "v": 218059945
     }
   ],
   "meta": {
-    "latestDate": "2026-12-04",
+    "latestDate": "2026-12-07",
     "rowCount": 220,
     "retentionRows": 220,
     "ma60Ready": true,
@@ -1794,9 +1794,9 @@
   },
   "status": {
     "state": "pass",
-    "lastRequestedAt": "2026-12-04T18:57:36.279Z",
-    "lastRefreshAt": "2026-12-04T18:57:36.279Z",
-    "lastGoodAt": "2026-12-04T18:57:36.279Z",
+    "lastRequestedAt": "2026-12-07T20:59:46.773Z",
+    "lastRefreshAt": "2026-12-07T20:59:46.773Z",
+    "lastGoodAt": "2026-12-07T20:59:46.773Z",
     "lastError": null
   }
 }
