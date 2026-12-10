@@ -5,7 +5,7 @@
   "type": "etf",
   "active": true,
   "createdAt": "2026-06-16T01:47:31.987Z",
-  "updatedAt": "2026-12-09T22:44:45.571Z",
+  "updatedAt": "2026-12-10T00:48:08.273Z",
   "inactiveAt": null,
   "source": {
     "primary": "twse",
@@ -1794,9 +1794,9 @@
   },
   "status": {
     "state": "pass",
-    "lastRequestedAt": "2026-12-09T22:44:45.571Z",
-    "lastRefreshAt": "2026-12-09T22:44:45.571Z",
-    "lastGoodAt": "2026-12-09T22:44:45.571Z",
+    "lastRequestedAt": "2026-12-10T00:48:08.273Z",
+    "lastRefreshAt": "2026-12-10T00:48:08.273Z",
+    "lastGoodAt": "2026-12-10T00:48:08.273Z",
     "lastError": null
   }
 }
