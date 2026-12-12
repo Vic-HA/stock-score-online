@@ -1,7 +1,7 @@
 {
   "build": "TWSE_HISTORY_SNAPSHOT_V03_PHASE_D_PER_SYMBOL_COMPAT",
   "builder": "PHASE_D_HISTORY_CACHE_V0_5_REFRESH_STATUS",
-  "updatedAt": "2026-12-12T00:49:32.130Z",
+  "updatedAt": "2026-12-12T03:16:49.651Z",
   "sourceLatestDate": "2026-12-11",
   "retentionRows": 220,
   "symbols": {
@@ -86340,7 +86340,7 @@
         "h": 1430,
         "l": 1385,
         "c": 1400,
-        "v": 3438017
+        "v": 3458017
       }
     ],
     "8046": [
@@ -94050,11 +94050,11 @@
     "snapshotSymbolsPreserved": 53,
     "snapshotSymbolsWritten": 53,
     "phaseDStatus": {
-      "lastRunAt": "2026-12-12T00:47:54.114Z",
+      "lastRunAt": "2026-12-12T03:13:49.965Z",
       "passSymbols": [
-        "6189",
-        "6415",
-        "6505",
+        "6669",
+        "8046",
+        "9910",
         "0050",
         "00981A",
         "1101",
